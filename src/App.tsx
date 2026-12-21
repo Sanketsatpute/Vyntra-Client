@@ -12,7 +12,6 @@ import PublicRoute from './features/auth/components/PublicRoute';
 import TasksPage from './features/tasks/pages/TaskPage';
 import DashboardLayout from './layouts/DashboardLayout';
 import DashboardPage from './features/dashboard/pages/DashboardPage';
-import PlaceholderPage from './features/dashboard/pages/PlaceholderPage';
 import ProjectDetailsPage from './features/projects/pages/ProjectDetailsPage';
 import LabelsPage from './features/labels/pages/LabelsPage';
 import CalendarPage from './features/calendar/pages/CalendarPage';

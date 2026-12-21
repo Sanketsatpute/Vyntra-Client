@@ -1,7 +1,6 @@
 
 import { useMemo, useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
-import type { ReactNode } from 'react';
 import {
   ChevronLeft,
   ChevronRight,

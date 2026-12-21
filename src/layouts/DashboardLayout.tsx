@@ -13,7 +13,6 @@ import {
   ListTodo,
   Users,
   Settings,
-  Layers3,
   Menu,
   X,
   CalendarDays,

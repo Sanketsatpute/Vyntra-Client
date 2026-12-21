@@ -618,27 +618,27 @@ function DashboardPage() {
             </div>
 
          {/* Workspace Activity */}
-<div className="flex max-h-[480px] flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
-  <div className="flex shrink-0 items-center justify-between">
-    <div>
-      <h3 className="font-bold text-slate-900">
-        Workspace Activity
-      </h3>
+          <div className="flex max-h-[480px] flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <div className="flex shrink-0 items-center justify-between">
+              <div>
+                <h3 className="font-bold text-slate-900">
+                  Workspace Activity
+                </h3>
 
-      <p className="mt-1 text-sm text-slate-500">
-        Recent updates from your team.
-      </p>
-    </div>
+                <p className="mt-1 text-sm text-slate-500">
+                  Recent updates from your team.
+                </p>
+              </div>
 
-    <div className="rounded-lg bg-indigo-50 p-2 text-indigo-600">
-      <Clock3 size={18} />
-    </div>
-  </div>
+              <div className="rounded-lg bg-indigo-50 p-2 text-indigo-600">
+                <Clock3 size={18} />
+              </div>
+            </div>
 
-  <div className="mt-4 min-h-0 flex-1 overflow-y-auto">
-    <OrganizationActivityFeed organizationId={organizationId} />
-  </div>
-</div>
+            <div className="mt-4 min-h-0 flex-1 overflow-y-auto">
+              <OrganizationActivityFeed organizationId={organizationId} />
+            </div>
+          </div>
 
           </section>
 

@@ -103,8 +103,6 @@ function ProjectDetailsPage() {
 
   const {
     data: tasks = [],
-    isLoading: tasksLoading,
-    isError: tasksError,
     } = useQuery({
     queryKey: ['tasks', organizationId, projectId],
     queryFn: () =>

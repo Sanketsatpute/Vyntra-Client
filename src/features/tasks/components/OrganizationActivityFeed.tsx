@@ -1,7 +1,6 @@
 import {
   CirclePlus,
   Pencil,
-  CheckCircle2,
   UserCheck,
   UserMinus,
   Trash2,
