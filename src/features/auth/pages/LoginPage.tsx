@@ -127,12 +127,40 @@ const LoginPage = () => {
 
             </form>
 
+            <div className="mt-5 rounded-lg border border-blue-100 bg-blue-50/50 p-3">
+                <div className="flex items-center justify-between">
+                    <p className="text-sm font-semibold text-slate-800">
+                        Want to explore the application?
+                    </p>
+                    <span className="rounded-full bg-blue-100 px-2 py-0.5 text-xs font-medium text-blue-700">
+                        Demo access
+                    </span>
+                </div>
+
+                <p className="mt-1 text-xs text-slate-500">
+                    Use our preloaded demo account without creating a new account.
+                </p>
+
+                <div className="mt-3 flex items-center justify-between text-sm">
+                    <div>
+                        <p className="text-xs text-slate-500">Email</p>
+                        <p className="font-medium text-slate-700">
+                            aarav.deshmukh@aarohandigital.in
+                        </p>
+                    </div>
+
+                    <div>
+                        <p className="text-xs text-slate-500">Password</p>
+                        <p className="font-medium text-slate-700">
+                            rootadmin@1234
+                        </p>
+                    </div>
+                </div>
+            </div>
+
             <p className="mt-8 text-center text-sm text-slate-500">
                 Don't have an account?{' '}
-                <Link
-                    to="/register"
-                    className="font-semibold text-blue-600 hover:text-blue-700"
-                >
+                <Link to="/register" className="font-semibold text-blue-600 hover:text-blue-700" >
                     Create an account
                 </Link>
             </p>
